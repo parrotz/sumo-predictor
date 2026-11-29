@@ -1,0 +1,150 @@
+{
+  "complete_metadata": {
+    "date": "202609",
+    "startDate": "2026-09-13T00:00:00Z",
+    "endDate": "2026-09-27T00:00:00Z",
+    "yusho": [{"type": "Makuuchi", "rikishiId": 8850}],
+    "specialPrizes": []
+  },
+  "null_yusho_metadata": {
+    "date": "202609",
+    "startDate": "2026-09-13T00:00:00Z",
+    "endDate": "2026-09-27T00:00:00Z",
+    "yusho": null,
+    "specialPrizes": null
+  },
+  "sentinel_metadata": {
+    "startDate": "0001-01-01T00:00:00Z",
+    "endDate": "0001-01-01T00:00:00Z",
+    "yusho": null
+  },
+  "published_banzuke": {
+    "bashoId": "202609",
+    "division": "Makuuchi",
+    "east": [
+      {
+        "side": "East",
+        "rikishiID": 8850,
+        "shikonaEn": "Onosato",
+        "shikonaJp": "大の里　泰輝",
+        "rankValue": 101,
+        "rank": "Yokozuna 1 East",
+        "record": [],
+        "wins": 0,
+        "losses": 0,
+        "absences": 0
+      }
+    ],
+    "west": [
+      {
+        "side": "West",
+        "rikishiID": 8854,
+        "shikonaEn": "Aonishiki",
+        "shikonaJp": "安青錦",
+        "rankValue": 202,
+        "rank": "Ozeki 2 East",
+        "record": [],
+        "wins": 0,
+        "losses": 0,
+        "absences": 0
+      }
+    ]
+  },
+  "started_banzuke": {
+    "bashoId": "202609",
+    "division": "Makuuchi",
+    "east": [
+      {
+        "side": "East",
+        "rikishiID": 8850,
+        "shikonaEn": "Onosato",
+        "shikonaJp": "大の里　泰輝",
+        "rankValue": 101,
+        "rank": "Yokozuna 1 East",
+        "record": [],
+        "wins": 1,
+        "losses": 0,
+        "absences": 0
+      }
+    ],
+    "west": [
+      {
+        "side": "West",
+        "rikishiID": 8854,
+        "shikonaEn": "Aonishiki",
+        "shikonaJp": "安青錦",
+        "rankValue": 202,
+        "rank": "Ozeki 2 East",
+        "record": [],
+        "wins": 0,
+        "losses": 0,
+        "absences": 0
+      }
+    ]
+  },
+  "unpublished_banzuke": {
+    "bashoId": "202701",
+    "division": "Makuuchi",
+    "east": null,
+    "west": null
+  },
+  "empty_banzuke": {
+    "bashoId": "195801",
+    "division": "Makuuchi",
+    "east": [],
+    "west": []
+  },
+  "unknown_banzuke": {
+    "unexpected": []
+  },
+  "torikumi_day_16": {
+    "date": "202211-16",
+    "torikumi": [
+      {
+        "id": "202211-16-2-1-22",
+        "bashoId": "202211",
+        "division": "Makuuchi",
+        "day": 16,
+        "matchNo": 2,
+        "eastId": 1,
+        "westId": 22,
+        "kimarite": "oshidashi",
+        "winnerId": 22
+      }
+    ]
+  },
+  "empty_day_16": {
+    "date": "202609",
+    "startDate": "2026-09-13T00:00:00Z",
+    "endDate": "2026-09-27T00:00:00Z",
+    "yusho": null,
+    "specialPrizes": null
+  },
+  "empty_torikumi_day_16": {
+    "date": "202609-16",
+    "torikumi": []
+  },
+  "empty_torikumi": {
+    "torikumi": []
+  },
+  "measurements_page": [
+    {"id": "202609-8854", "bashoId": "202609", "rikishiId": 8854, "height": 182, "weight": 142},
+    {"id": "202609-8850", "bashoId": "202609", "rikishiId": 8850, "height": 191, "weight": 181}
+  ],
+  "rikishi_page": {
+    "limit": 1000,
+    "skip": 0,
+    "total": 1,
+    "records": [
+      {
+        "id": 2,
+        "shikonaEn": "Asanoyama",
+        "heya": "Takasago",
+        "birthDate": "1994-03-01T00:00:00Z",
+        "height": 188,
+        "weight": 172,
+        "debut": "201603"
+      }
+    ]
+  }
+}
